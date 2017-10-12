@@ -1,9 +1,20 @@
 # Setting up Apache Kafka
 
-## Setting up Java JDK 8
-Install the Java JDK 8
+## Setting up Apache Kafka in Ubuntu VM
+
+### Setting up Java JDK 8
+
+Install latest Java 8 JDK with
 
     sudo apt-get install openjdk-8-jdk
 
-## Setting up Apache Kafka in Ubuntu VM
+### Setting up Zookeeper
+
+Install Zookeeper with
+
+    sudo apt-get install zookeeper zookeeperd
+
+### Download Apache Kafka
+
     wget https://kafka.apache.org/
+
