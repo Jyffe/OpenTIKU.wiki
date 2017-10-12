@@ -14,6 +14,12 @@ Install Zookeeper with
 
     sudo apt-get install zookeeper zookeeperd
 
+Verify that Zookeeper is working with
+
+    echo ruok | nc localhost 2181
+
+Server should reply with "imok"
+
 ### Download Apache Kafka
 
     wget https://kafka.apache.org/
