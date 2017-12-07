@@ -3,3 +3,5 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 
 # Install Node and NPM
 brew install node
+
+Verify the installation with `node -v` and `npm -v`
