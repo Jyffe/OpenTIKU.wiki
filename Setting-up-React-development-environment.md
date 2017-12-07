@@ -17,16 +17,33 @@ Create project folder with `mkdir Project`, change directory with `cd Project` a
 Install Webpack with `npm i webpack -S`.
 
 Create Webpack configuration file with `nano webpack.config.js`and add the following lines in it:
+```
+var webpack = require('webpack');
+var path = require('path');
 
-> var webpack = require('webpack');
-> var path = require('path');
-> var BUILD_DIR = path.resolve(__dirname, 'src/client/public');
-> var APP_DIR = path.resolve(__dirname, 'src/client/app');
-> var config = {
->   entry: APP_DIR + '/index.jsx',
->   output: {
->     path: BUILD_DIR,
->     filename: 'bundle.js'
->   }
-> };
+var BUILD_DIR = path.resolve(__dirname, 'src/client/public');
+var APP_DIR = path.resolve(__dirname, 'src/client/app');
 
+var config = {
+  entry: APP_DIR + '/index.jsx',
+  output: {
+    path: BUILD_DIR,
+    filename: 'bundle.js'
+  }
+};
+
+module.exports = config;
+```
+## Install and configure Babel
+Install Babel with `npm i babel-loader babel-core babel-preset-env babel-preset-react -S`
+
+Create Babel configuration file with `nano .babelrc` and add the following lines in it:
+```
+{
+  "presets" : ["es2017", "react"]
+}
+```
+
+
+
+Create a simple index.jsx file for testing environment setup with `nano /src/client/app/index.jsx`
