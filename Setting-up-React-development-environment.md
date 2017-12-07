@@ -9,6 +9,4 @@ Verify the installation with `node -v` and `npm -v` to see version information f
 To update Node and NPM installation later on use `brew update` and `brew update node`.
 
 # Create a React -project
-`mkdir Project`
-`cd Project`
-`npm init`
+Create project folder with `mkdir Project`, change directory with `cd Project` and initialize the directory with `npm init`.
