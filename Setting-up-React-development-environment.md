@@ -18,17 +18,17 @@ Install Webpack with `npm i webpack -S`.
 
 Create Webpack configuration file with `nano webpack.config.js`and add the following lines in it:
 
-`var webpack = require('webpack');`
-`var path = require('path');`
-``
-`var BUILD_DIR = path.resolve(__dirname, 'src/client/public');`
-var APP_DIR = path.resolve(__dirname, 'src/client/app');
+> `var webpack = require('webpack');`
+> `var path = require('path');`
+> ``
+> `var BUILD_DIR = path.resolve(__dirname, 'src/client/public');`
+> var APP_DIR = path.resolve(__dirname, 'src/client/app');
 
-var config = {
-  entry: APP_DIR + '/index.jsx',
-  output: {
-    path: BUILD_DIR,
-    filename: 'bundle.js'
-  }
-};`
+> var config = {
+>   entry: APP_DIR + '/index.jsx',
+>   output: {
+>     path: BUILD_DIR,
+>     filename: 'bundle.js'
+>   }
+> };`
 
