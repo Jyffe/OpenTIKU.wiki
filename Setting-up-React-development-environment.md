@@ -85,3 +85,5 @@ Create index.html file for testing environment setup with `nano src/client/index
   </body>
 </html>
 ```
+
+Run the following command to create the bundle.js file `./node_modules/.bin/webpack -d` and open the index.html file in browser to check out that everything works OK.
