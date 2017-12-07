@@ -77,7 +77,7 @@ Create index.html file for testing environment setup with `nano src/client/index
 <html>
   <head>
     <meta charset="utf-8">
-    <title>React.js using NPM, Babel6 and Webpack</title>
+    <title>React.js using NPM, Babel and Webpack</title>
   </head>
   <body>
     <div id="app" />
