@@ -50,7 +50,7 @@ Install Babel with `npm i babel-loader babel-core babel-preset-env babel-preset-
 Create Babel configuration file with `nano .babelrc` and add the following lines in it:
 ```
 {
-  "presets" : ["es2017", "react"]
+  "presets" : ["env", "react"]
 }
 ```
 ## Install React
