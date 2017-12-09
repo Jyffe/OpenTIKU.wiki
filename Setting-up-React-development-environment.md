@@ -45,12 +45,14 @@ module.exports = config;
 
 ```
 ## Install and configure Babel
-Install Babel with `npm i babel-loader babel-core babel-preset-env babel-preset-react -S`
+Install Babel with `npm i babel-loader babel-core babel-preset-env babel-preset-react -S`.
+Install Babel class properties transform with `npm install --save-dev babel-plugin-transform-class-properties`.
 
 Create Babel configuration file with `nano .babelrc` and add the following lines in it:
 ```
 {
-  "presets" : ["env", "react"]
+  "presets" : ["env", "react"],
+  "plugins" : ["transform-class-properties"]
 }
 ```
 ## Install React
