@@ -90,7 +90,7 @@ Create index.html file for testing environment setup with `nano src/client/index
 
 Run the following command to create the bundle.js file `./node_modules/.bin/webpack -d` and open the index.html file in browser to check out that everything works OK.
 
-##Use NPM as tool runner
+## Use NPM as tool runner
 Modify package.json file with `nano package.json` and add the following lines in it:
 ```
 {
