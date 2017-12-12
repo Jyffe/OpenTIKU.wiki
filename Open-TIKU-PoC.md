@@ -8,13 +8,19 @@ The Open TIKU PoC has the following functional and non-functional requirements.
 
 |#|Requirement|Description|Priority|
 |-|-----------|-----------|--------|
-|FR001|Receiving events from an external system|System must be able to receive events from an external systems by using a well defined interface.|MANDATORY|
+|FR001|Receiving events from an external system|System must be able to receive events from an external systems by using a defined interface.|MANDATORY|
 |FR002|Persistent events|System must be able to persist the events it receives.|MANDATORY|
+|FR003|Persistent targets|System must have a persistent target (object i.e. thing that event is about) storage. For purpose of the PoC the targets can be hard coded into the system without a possibility to manage them.|MANDATORY|
+|FR004|Updating state|System must change state of its targets automatically based on the received events.|MANDATORY|
 
 ## Non-functional requirements (NFR's)
 |#|Requirement|Description|Priority|
 |-|-----------|-----------|--------|
 |NFR001|Web UI|System must provide a Web UI for viewing the information.|MANDATORY|
 |NFR002|OSS|System must be based purely on OSS.|MANDATORY|
+
+## Use cases
+
+## User stories
 
 ## Technology stack
