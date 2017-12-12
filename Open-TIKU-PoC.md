@@ -23,6 +23,7 @@ The Open TIKU PoC has the following functional and non-functional requirements.
 |FR013|Viewing event details|The UI must be able to show detailed event information.|MANDATORY|
 |FR014|Viewing target details|The UI must be able to show detailed target information.|MANDATORY|
 |FR015|Viewing incidents details|The UI must be able to show detailed incident information.|MANDATORY|
+|FR016|Changing state of incident|The UI must allow changing state of an incident based on the defined state transitions.|
 
 ## Non-functional requirements (NFR's)
 |#|Requirement|Description|Priority|
