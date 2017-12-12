@@ -73,3 +73,5 @@ The Open TIKU PoC has the following functional and non-functional requirements.
 ## Technology stack
 
 ## Tool chain
+### Modelling
+Visual Paradigm CE https://www.visual-paradigm.com/
