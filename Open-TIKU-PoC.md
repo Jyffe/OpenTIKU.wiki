@@ -18,8 +18,11 @@ The Open TIKU PoC has the following functional and non-functional requirements.
 ## Non-functional requirements (NFR's)
 |#|Requirement|Description|Priority|
 |-|-----------|-----------|--------|
-|NFR001|Web UI|System must provide a Web UI for viewing the information.|MANDATORY|
-|NFR002|OSS|System must be based purely on OSS.|MANDATORY|
+|NFR001|Web UI|The system must provide a Web UI for viewing the information.|MANDATORY|
+|NFR002|OSS|The system must be based purely on OSS.|MANDATORY|
+|NFR003|Scalability|The system must scale from a single node to a large scale cloud environment.|MANDATORY|
+|NFR004|HA|The system must be highly available without a single point of failure.|MANDATORY|
+|NFR005|Responsive UI|The UI must be responsive and work with any touch points.|MANDATORY|
 
 ## Use cases
 
