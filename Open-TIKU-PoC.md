@@ -8,7 +8,7 @@ The Open TIKU PoC has the following functional and non-functional requirements.
 
 |#|Requirement|Description|Priority|
 |-|-|-|-|
-|FR001|Receiving events from an external system|The system must be able to receive events from an external systems by using a defined interface.|MANDATORY|
+|FR001|Receiving events from an external system|The system must be able to receive events from an external systems by publishing a generic Event API.|MANDATORY|
 |FR002|Persistent events|The system must be able to persist the events it receives.|MANDATORY|
 |FR003|Persistent targets|The system must have a persistent target (object i.e. thing that event is about) storage. For purpose of the PoC the targets can be hard coded into the system without a possibility to manage them by using the UI.|MANDATORY|
 |FR004|Updating state of the targets|The system must change state of its targets automatically based on the received events.|MANDATORY|
@@ -23,7 +23,7 @@ The Open TIKU PoC has the following functional and non-functional requirements.
 |FR013|Viewing event details|The UI must be able to show detailed event information.|MANDATORY|
 |FR014|Viewing target details|The UI must be able to show detailed target information.|MANDATORY|
 |FR015|Viewing incidents details|The UI must be able to show detailed incident information.|MANDATORY|
-|FR016|Changing state of incident|The UI must allow changing state of an incident based on the defined state transitions.|
+|FR016|Changing state of incident|The UI must allow changing state of an incident based on the defined state transitions.|MANDATORY|
 
 ## Non-functional requirements (NFR's)
 |#|Requirement|Description|Priority|
@@ -46,9 +46,10 @@ The Open TIKU PoC has the following functional and non-functional requirements.
 |Stakeholders||
 |Preconditions|1. Open TIKU is up and running<br/>2. There is at least one external system integration up and running|
 |Postconditions|Minimal guarantees:<br/>Success guarantees:<br/>1. Change in the external system state is visible in Open TIKU UI|
-|Triggers||
-|Basic Flow||
+|Triggers|An external system sends an event to Open TIKU about its state change.|
+|Basic Flow|1. An external system sends an event to Open TIKU about its state change by using the Generic Event API published by Open TIKU.|
 |Extensions||
+|Error Scenarios||
 
 |ATTRIBUTE|VALUE|
 |-|-|
@@ -62,6 +63,7 @@ The Open TIKU PoC has the following functional and non-functional requirements.
 |Triggers||
 |Basic Flow||
 |Extensions||
+|Error Scenarios||
 
 
 ## User stories
