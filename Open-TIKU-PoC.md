@@ -39,6 +39,19 @@ The Open TIKU PoC has the following functional and non-functional requirements.
 
 |ATTRIBUTE|VALUE|
 |-|-|
+|ID|UC01|
+|Use Case|Change in external system state|
+|Primary Actor|TIKU Operator|
+|Epic / User Story|In order to maintain situational awareness as a TIKU Operator, I want to see any state changes happening in the observed domain.|
+|Stakeholders||
+|Preconditions|1. Open TIKU is up and running<br/>2. There is at least one external system integration up and running|
+|Postconditions|Minimal guarantees:<br/>Success guarantees:<br/>1. Change in the external system state is visible in Open TIKU UI|
+|Triggers||
+|Basic Flow||
+|Extensions||
+
+|ATTRIBUTE|VALUE|
+|-|-|
 |ID||
 |Use Case||
 |Primary Actor||
