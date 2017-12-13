@@ -41,15 +41,16 @@ The Open TIKU PoC has the following functional and non-functional requirements.
 |-|-|
 |ID|UC01|
 |Use Case|Change in external system state|
+|Related Requirements|FR001, FR002, FR010, FR013|
 |Primary Actor|TIKU Operator|
 |Epic / User Story|In order to maintain situational awareness as a TIKU Operator, I want to see any state changes happening in the observed domain.|
-|Stakeholders||
+|Stakeholders|None|
 |Preconditions|1. Open TIKU is up and running<br/>2. There is at least one external system integration up and running|
 |Postconditions|Minimal guarantees:<br/>Success guarantees:<br/>1. Change in the external system state is visible in Open TIKU UI|
 |Triggers|An external system sends an event to Open TIKU about its state change.|
-|Basic Flow|1. An external system sends an event to Open TIKU about its state change by using the Generic Event API published by Open TIKU.|
-|Extensions||
-|Error Scenarios||
+|Basic Flow|1. An external system sends an event to Open TIKU about its state change by using the Generic Event API published by Open TIKU.<br/>2. Open TIKU stores the event in a persistent storage.<br/>3. Open TIKU notifies the Web UI about the new event.<br/>4. Web UI shows the event in the UI.<br/>5. The TIKU Operator sees the new event in the UI and is able to view the event details.|
+|Extensions|None|
+|Error Scenarios|TBD|
 
 |ATTRIBUTE|VALUE|
 |-|-|
